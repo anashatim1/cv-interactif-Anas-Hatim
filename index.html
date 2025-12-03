@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Anas Hatim</div>
+        <nav class="navbar">
+            <ul>   
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">My Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <h1>Welcome to My Portfolio</h1>
+            <p>A basic showcase of my foundational HTML and CSS skills.</p>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="profile-card">
+                    <div class="profile-picture">
+                        <img src="my img.jpeg" alt="">
+                    </div>
+                    <h3>Anas Hatim</h3>
+                    <p class="role">Future Web Developer</p>
+                </div>
+                <div class="description">
+                    <p>Hello! I'm Anas Hatim, and I'm a Student in faculter of science semlalia.</p>
+                    <p>I am a second-year computer science student at the Faculty of Sciences Semlalia (FSSM), passionate about software development and problem-solving. Throughout my academic journey, I have built solid foundations in web development, C programming, and algorithmic thinking, which strengthened my ability to design efficient and structured solutions. I am continuously improving my technical skills and exploring new technologies, with the ambition to grow into a versatile and creative developer. This portfolio showcases my projects, learning progress, and dedication to mastering the world of computer science.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>product selling web site</h3>
+                    <p>A multi-column blog design utilizing CSS.</p>
+                   
+                </div>
+
+                <div class="project-card">
+                    <h3>event website</h3>
+                    <p>A focused website page built to practice fundamental HTML structure and basic CSS animations.</p>
+                
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message (Optional)</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Anas Hatim. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
